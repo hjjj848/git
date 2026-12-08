@@ -18,4 +18,4 @@ git commit -m "说明"   # 存档
 git push              # 推到 GitHub
 ```
 
-- 这一行是在 try-readme 分支上写的
+- 这一行是在分支上写的，合并后会回到 main
